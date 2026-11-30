@@ -26,6 +26,11 @@ Aufbau und Auszeichnung sind in der [englischen Fassung](README.md#contents) bes
 - Die Seiten wurden mit Claude (Anthropic, 2026) nach den Seitenbildern in eScriptorium transkribiert (*Archäologie*: Digitalisate des Getty Research Institute im Internet Archive); Abkürzungen, Kurztitel und Stellenangaben wurden per Skript ausgezeichnet.
 - Das ist eine Arbeitstranskription, **keine kritische Edition**, und nicht vollständig gegen den Druck Korrektur gelesen. Fehler bitte als Issue melden, mit Stichwort oder Paragraph.
 
+## Änderungen in 1.1.0 (30. 11. 2026)
+
+- *Lehnwörter*: Jeruschalmi-Stellen nach Krotoschiner Blatt („50ᵇ₃₂“) verweisen jetzt auf die genaue Stelle in Guggenheimers Zählung statt auf den Traktat (2198 Stellen, über die Konkordanz Venedig/Krotoschin von Sefaria); Sifre ist nach Piska verlinkt (239).
+- Die *Archäologie* ist unverändert.
+
 ## Lizenz
 
 - Samuel Krauss (†1948) und Immanuel Löw (†1944): Die gedruckten Werke sind **gemeinfrei**.
@@ -33,6 +38,6 @@ Aufbau und Auszeichnung sind in der [englischen Fassung](README.md#contents) bes
 
 ## Zitieren
 
-Itkin, Igor Mendel (Hg.): *Samuel Krauss – digital edition*, Version 1.0.0, 2026. https://doi.org/10.5281/zenodo.24465261
+Itkin, Igor Mendel (Hg.): *Samuel Krauss – digital edition*, Version 1.1.0, 2026. https://doi.org/10.5281/zenodo.24465261
 
 Siehe [CITATION.cff](CITATION.cff). Jede Version wird auf Zenodo mit eigener DOI archiviert.
