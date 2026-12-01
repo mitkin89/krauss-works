@@ -28,8 +28,9 @@ Aufbau und Auszeichnung sind in der [englischen Fassung](README.md#contents) bes
 
 ## Änderungen in 1.3.0 (1. 12. 2026)
 
-- *Archäologie*: Die Stellenangaben sind jetzt auch im Repo verlinkt (24 045 `<a class="aref" data-sref="…">`), so wie Safran sie beim Lesen erkennt: Bibel, Mischna, Tosefta (auch über Zuckermandels Seite, „T 5,4, 602₁₁“), Bavli, Jeruschalmi, Midrasch rabba, Sifre, Josephus, Maimonides. Bisher stand der Text ohne Links im Repo. Die Markdown-Fassung bleibt ohne Links.
+- *Archäologie*: Die Stellenangaben sind jetzt auch im Repo verlinkt (24 046 `<a class="aref" data-sref="…">`), so wie Safran sie beim Lesen erkennt: Bibel, Mischna, Tosefta (auch über Zuckermandels Seite, „T 5,4, 602₁₁“), Bavli, Jeruschalmi, Midrasch rabba, Sifre, Josephus, Maimonides. Bisher stand der Text ohne Links im Repo. Die Markdown-Fassung bleibt ohne Links.
 - *Archäologie*: ein doppeltes „und“ in § 86 berichtigt.
+- *Lehnwörter*: Jalkut-Schimoni-Stellen nach Remes („Jalk Esth § 1049“, „Sam § 165“) sind jetzt verlinkt (733). Jede Nummer wird gegen den Remes-Bereich des genannten Buches geprüft; Angaben nach Blatt und Spalte der Ausgabe Venedig 1566 („50ᶜ₁₅“) bleiben vorerst unverlinkt.
 
 ## Änderungen in 1.2.0 (1. 12. 2026)
 

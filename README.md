@@ -47,8 +47,9 @@ The data were prepared for the free desktop library [Safran](https://github.com/
 
 ## Changes in 1.3.0 (2026-12-01)
 
-- *Archäologie*: references are now linked in the repository as well (24,045 `<a class="aref" data-sref="…">`), as Safran recognizes them while reading: Bible, Mishnah, Tosefta (also by Zuckermandel's page, „T 5,4, 602₁₁“), Bavli, Yerushalmi, Midrash Rabbah, Sifre, Josephus, Maimonides. Until now the text was in the repository without links. The Markdown version stays without links.
+- *Archäologie*: references are now linked in the repository as well (24,046 `<a class="aref" data-sref="…">`), as Safran recognizes them while reading: Bible, Mishnah, Tosefta (also by Zuckermandel's page, „T 5,4, 602₁₁“), Bavli, Yerushalmi, Midrash Rabbah, Sifre, Josephus, Maimonides. Until now the text was in the repository without links. The Markdown version stays without links.
 - *Archäologie*: a doubled „und“ in § 86 corrected.
+- *Lehnwörter*: Yalkut Shimoni references by remez („Jalk Esth § 1049“, „Sam § 165“) are now linked (733). Each number is checked against the remez range of the book named; references by folio and column of the Venice 1566 edition („50ᶜ₁₅“) remain unlinked for now.
 
 ## Changes in 1.2.0 (2026-12-01)
 
