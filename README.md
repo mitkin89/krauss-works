@@ -36,6 +36,7 @@ The data were prepared for the free desktop library [Safran](https://github.com/
 
 - `<abbr class="gab" data-t="…">` – an abbreviation (or a short title, class `kbib`) with its expansion.
 - `<a class="dsrc" data-sref="…">` – a reference resolved to a [Sefaria](https://www.sefaria.org)-style reference.
+- In the *Archäologie*, `<a class="aref" data-sref="…">` is a reference resolved to a Sefaria-style reference.
 - In the *Archäologie*, a note is `<sup class="footnote-marker">n</sup><i class="footnote">…</i>` at the place of the note number.
 - In the dictionaries, `<div class="dl" style="margin-left:Nem">` is one paragraph of the entry.
 
@@ -43,6 +44,11 @@ The data were prepared for the free desktop library [Safran](https://github.com/
 
 - The pages were transcribed with Claude (Anthropic, 2026) from page images in eScriptorium (*Archäologie*: digitizations of the Getty Research Institute on the Internet Archive); abbreviations, short titles and references were marked by script.
 - This is a working transcription, **not a critical edition**; it has not been proofread completely against the print. Please report errors as an issue, with headword or paragraph.
+
+## Changes in 1.3.0 (2026-12-01)
+
+- *Archäologie*: references are now linked in the repository as well (24,045 `<a class="aref" data-sref="…">`), as Safran recognizes them while reading: Bible, Mishnah, Tosefta (also by Zuckermandel's page, „T 5,4, 602₁₁“), Bavli, Yerushalmi, Midrash Rabbah, Sifre, Josephus, Maimonides. Until now the text was in the repository without links. The Markdown version stays without links.
+- *Archäologie*: a doubled „und“ in § 86 corrected.
 
 ## Changes in 1.2.0 (2026-12-01)
 
@@ -61,6 +67,6 @@ The data were prepared for the free desktop library [Safran](https://github.com/
 
 ## Citation
 
-Itkin, Igor Mendel (ed.): *Samuel Krauss – digital edition*, version 1.2.0, 2026. https://doi.org/10.5281/zenodo.24465261
+Itkin, Igor Mendel (ed.): *Samuel Krauss – digital edition*, version 1.3.0, 2026. https://doi.org/10.5281/zenodo.24465261
 
 See [CITATION.cff](CITATION.cff). Each release is archived on Zenodo with its own DOI.
