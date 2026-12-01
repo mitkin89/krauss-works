@@ -44,6 +44,11 @@ The data were prepared for the free desktop library [Safran](https://github.com/
 - The pages were transcribed with Claude (Anthropic, 2026) from page images in eScriptorium (*Archäologie*: digitizations of the Getty Research Institute on the Internet Archive); abbreviations, short titles and references were marked by script.
 - This is a working transcription, **not a critical edition**; it has not been proofread completely against the print. Please report errors as an issue, with headword or paragraph.
 
+## Changes in 1.2.0 (2026-12-01)
+
+- *Lehnwörter*: Mishnah references without a preceding “M” („Kel. XV, 1“, „Sota IX, 15“) are now linked (122), as are Midrash Rabbah references of the form „Gen r c. 1“, „Thr r c. 1“ (92) and Tosefta with Roman chapter numbers („T Bm XI, 10“, 19).
+- The *Archäologie* is unchanged.
+
 ## Changes in 1.1.0 (2026-11-30)
 
 - *Lehnwörter*: Yerushalmi references by Krotoschin folio („50ᵇ₃₂“) now point to the exact passage in Guggenheimer's numbering instead of the tractate (2,198 references, via the Venice/Krotoschin concordance from Sefaria); Sifre is linked by piska (239).
@@ -56,6 +61,6 @@ The data were prepared for the free desktop library [Safran](https://github.com/
 
 ## Citation
 
-Itkin, Igor Mendel (ed.): *Samuel Krauss – digital edition*, version 1.1.0, 2026. https://doi.org/10.5281/zenodo.24465261
+Itkin, Igor Mendel (ed.): *Samuel Krauss – digital edition*, version 1.2.0, 2026. https://doi.org/10.5281/zenodo.24465261
 
 See [CITATION.cff](CITATION.cff). Each release is archived on Zenodo with its own DOI.

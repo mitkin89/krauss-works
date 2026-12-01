@@ -26,6 +26,11 @@ Aufbau und Auszeichnung sind in der [englischen Fassung](README.md#contents) bes
 - Die Seiten wurden mit Claude (Anthropic, 2026) nach den Seitenbildern in eScriptorium transkribiert (*Archäologie*: Digitalisate des Getty Research Institute im Internet Archive); Abkürzungen, Kurztitel und Stellenangaben wurden per Skript ausgezeichnet.
 - Das ist eine Arbeitstranskription, **keine kritische Edition**, und nicht vollständig gegen den Druck Korrektur gelesen. Fehler bitte als Issue melden, mit Stichwort oder Paragraph.
 
+## Änderungen in 1.2.0 (1. 12. 2026)
+
+- *Lehnwörter*: Mischna-Stellen ohne vorangestelltes „M“ („Kel. XV, 1“, „Sota IX, 15“) sind jetzt verlinkt (122), ebenso Midrasch rabba in der Form „Gen r c. 1“, „Thr r c. 1“ (92) und Tosefta mit römischem Kapitel („T Bm XI, 10“, 19).
+- Die *Archäologie* ist unverändert.
+
 ## Änderungen in 1.1.0 (30. 11. 2026)
 
 - *Lehnwörter*: Jeruschalmi-Stellen nach Krotoschiner Blatt („50ᵇ₃₂“) verweisen jetzt auf die genaue Stelle in Guggenheimers Zählung statt auf den Traktat (2198 Stellen, über die Konkordanz Venedig/Krotoschin von Sefaria); Sifre ist nach Piska verlinkt (239).
@@ -38,6 +43,6 @@ Aufbau und Auszeichnung sind in der [englischen Fassung](README.md#contents) bes
 
 ## Zitieren
 
-Itkin, Igor Mendel (Hg.): *Samuel Krauss – digital edition*, Version 1.1.0, 2026. https://doi.org/10.5281/zenodo.24465261
+Itkin, Igor Mendel (Hg.): *Samuel Krauss – digital edition*, Version 1.2.0, 2026. https://doi.org/10.5281/zenodo.24465261
 
 Siehe [CITATION.cff](CITATION.cff). Jede Version wird auf Zenodo mit eigener DOI archiviert.
